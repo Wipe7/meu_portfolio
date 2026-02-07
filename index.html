@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>William Peixoto — Desenvolvedor Web</title>
+  <meta name="description" content="Desenvolvimento web profissional. Catálogos interativos, sistemas customizados e automações para negócios." />
+  
+  <!-- SEO -->
+  <meta property="og:title" content="William Peixoto — Desenvolvedor Web">
+  <meta property="og:description" content="Catálogos interativos, sistemas customizados e automações para negócios">
+  <meta property="og:type" content="website">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/override.css" />
+  <link rel="stylesheet" href="css/sobre-simples.css" />
+</head>
+<body>
+
+<!-- Menu Hamburguer -->
+<button class="hamburger" id="hamburger" aria-label="Menu">
+  <span class="hamburger-line"></span>
+  <span class="hamburger-line"></span>
+  <span class="hamburger-line"></span>
+</button>
+
+<!-- Menu Mobile -->
+<nav class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-content">
+    <a href="#inicio" class="mobile-link">Início</a>
+    <a href="#sobre" class="mobile-link">Sobre</a>
+    <a href="#servicos" class="mobile-link">Serviços</a>
+    <a href="#projetos" class="mobile-link">Projetos</a>
+    <a href="#contato" class="mobile-link">Contato</a>
+    <a id="btnWppMobile" class="btn whatsapp">💬 WhatsApp</a>
+  </div>
+</nav>
+
+<!-- Header Desktop -->
+<header class="topbar">
+  <div class="container nav">
+    <div class="brand">
+      <div class="brand-icon">&lt;/&gt;</div>
+      <span class="brand-text">William Peixoto</span>
+    </div>
+    <div class="links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <a id="btnWppTop" class="btn whatsapp">💬 WhatsApp</a>
+  </div>
+</header>
+
+<!-- Banner Hero com Foto -->
+<section id="inicio" class="hero">
+  <div class="hero-grid">
+    <!-- Lado Esquerdo: Foto Profissional -->
+    <div class="hero-photo-container">
+      <div class="hero-photo-wrapper">
+        <!-- ADICIONE SUA FOTO AQUI -->
+        <img 
+          src="img/willi.png" 
+          alt="William Peixoto - Desenvolvedor Web"
+          class="hero-photo"
+        >
+        <!-- Caso não tenha foto ainda, aparece placeholder -->
+        <div class="photo-placeholder">
+          <span class="placeholder-icon">👨‍💻</span>
+          <span class="placeholder-text">Sua foto aqui</span>
+        </div>
+      </div>
+      
+      <!-- Badge flutuante -->
+      <div class="hero-badge-float">
+        <span class="badge-icon">✓</span>
+        <span class="badge-text">Disponível para projetos</span>
+      </div>
+    </div>
+    
+    <!-- Lado Direito: Texto -->
+    <div class="hero-content">
+      <div class="hero-label">
+        <span class="label-bracket">[</span>
+        <span class="label-text">Desenvolvedor Web</span>
+        <span class="label-bracket">]</span>
+      </div>
+      
+      <h1 class="hero-title">
+        Olá, eu sou o<br/>
+        <span class="gradient-text">William</span><br/>
+        <span class="hero-subtitle-inline">
+          Crio sites que aumentam suas vendas e economizam seu tempo!
+        </span>
+      </h1>
+      
+      <p class="hero-description">
+        Desenvolvimento web profissional com foco em resultados reais. 
+        Especializado em catálogos online, sistemas customizados e automações Python.
+      </p>
+      
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Responsivo</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">7-15</span>
+          <span class="stat-label">Dias entrega</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">24h</span>
+          <span class="stat-label">Resposta</span>
+        </div>
+      </div>
+      
+      <div class="hero-actions">
+        <a id="btnWppHero" class="btn whatsapp large">
+          💬 Iniciar projeto
+        </a>
+        <a href="#projetos" class="btn secondary large">
+          Ver portfolio
+        </a>
+      </div>
+      
+      <!-- Skills badges -->
+      <div class="hero-skills">
+        <span class="skill-badge">React</span>
+        <span class="skill-badge">Node.js</span>
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">HTML/CSS</span>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Background decorativo -->
+  <div class="hero-bg-decoration"></div>
+</section>
+
+<section id="servicos" class="container section">
+  <div class="section-header">
+    <span class="section-label">O que eu faço</span>
+    <h2>Serviços focados em resultado</h2>
+  </div>
+  
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🛍️</div>
+      <h3>Catálogo online</h3>
+      <p>Seu estoque organizado com fotos, preços e filtros. Cliente escolhe e vai direto pro WhatsApp fazer o pedido.</p>
+      <span class="service-price">A combinar</span>
+    </div>
+    
+    <div class="service-card featured">
+      <div class="service-badge">Mais pedido</div>
+      <div class="service-icon">💼</div>
+      <h3>Site profissional</h3>
+      <p>Site completo para sua empresa. Design moderno, responsivo e otimizado para aparecer no Google.</p>
+      <span class="service-price">A combinar</span>
+    </div>
+    
+    <div class="service-card">
+      <div class="service-icon">🎯</div>
+      <h3>Landing page</h3>
+      <p>Página única focada em conversão. Ideal para lançamentos, promoções ou captura de leads.</p>
+      <span class="service-price">A combinar</span>
+    </div>
+    
+    <div class="service-card">
+      <div class="service-icon">💳</div>
+      <h3>Cartão digital</h3>
+      <p>Substitui cartão de papel. Link compartilhável com seus contatos, redes sociais e portfólio.</p>
+      <span class="service-price">A combinar</span>
+    </div>
+    
+    <div class="service-card">
+      <div class="service-icon">📱</div>
+      <h3>Sistema web customizado</h3>
+      <p>Sistemas sob medida: cadastros, controle de estoque, agendamentos, relatórios e muito mais.</p>
+      <span class="service-price">A combinar</span>
+    </div>
+    
+    <div class="service-card">
+      <div class="service-icon">🐍</div>
+      <h3>Automação Python</h3>
+      <p>Scripts Python para automatizar tarefas: planilhas, emails, web scraping, integração de sistemas.</p>
+      <span class="service-price">A combinar</span>
+    </div>
+  </div>
+</section>
+
+<!-- Seção Sobre Mim -->
+<section id="sobre" class="about-section">
+  <div class="container section">
+    <div class="about-grid">
+      
+      <!-- Lado Esquerdo: Quem Sou -->
+      <div class="about-content">
+        <span class="section-label">Sobre mim</span>
+        <h2>Desenvolvedor web com foco em resultados</h2>
+        
+        <div class="about-text">
+          <p>
+            Sou desenvolvedor web especializado em criar soluções digitais que 
+            <strong>realmente funcionam</strong> para pequenos e médios negócios.
+          </p>
+          
+          <p>
+            Não faço apenas sites bonitos — desenvolvo ferramentas que 
+            <strong>aumentam vendas, economizam tempo e facilitam a vida</strong> 
+            dos meus clientes.
+          </p>
+          
+          <p>
+            Meu diferencial é transformar ideias em sistemas práticos, desde 
+            catálogos online até automações Python que eliminam trabalho manual.
+          </p>
+        </div>
+        
+        <div class="about-stats">
+          <div class="stat-box">
+            <div class="stat-number">100%</div>
+            <div class="stat-text">Projetos entregues</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">7-15</div>
+            <div class="stat-text">Dias de entrega</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">24h</div>
+            <div class="stat-text">Tempo de resposta</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Lado Direito: Tecnologias -->
+      <div class="tech-showcase">
+        <h3>Tecnologias que domino</h3>
+        
+        <div class="tech-category">
+          <h4>Frontend</h4>
+          <div class="tech-grid">
+            <div class="tech-item">
+              <span>React</span>
+            </div>
+            <div class="tech-item">
+              <span>HTML5</span>
+            </div>
+            <div class="tech-item">
+              <span>CSS3</span>
+            </div>
+            <div class="tech-item">
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="tech-category">
+        <h4>⚙️ Backend</h4>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Django</span>
+          <span class="tech-tag">Django REST</span>
+          <span class="tech-tag">Node.js</span>
+        </div>
+      </div>
+
+      <div class="tech-category">
+        <h4>💻 Frontend</h4>
+        <div class="tech-tags">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">Sass/SCSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="tech-category">
+        <h4>🗄️ Banco de Dados</h4>
+        <div class="tech-tags">
+          <span class="tech-tag">PostgreSQL</span>
+          <span class="tech-tag">MySQL</span>
+        </div>
+      </div>
+
+      <div class="tech-category">
+        <h4>🛠️ DevOps & Ferramentas</h4>
+        <div class="tech-tags">
+          <span class="tech-tag">Docker</span>
+          <span class="tech-tag">Git/GitHub</span>
+          <span class="tech-tag">VS Code</span>
+          <span class="tech-tag">Figma</span>
+        </div>
+      </div>
+        
+        <div class="tech-note">
+          <p>💡 Sempre aprendendo e me atualizando com as melhores práticas do mercado</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section id="projetos" class="container section">
+  <div class="section-header">
+    <span class="section-label">Portfolio</span>
+    <h2>Projetos reais que desenvolvi</h2>
+    <p class="section-subtitle">Soluções web para diferentes tipos de negócio</p>
+  </div>
+  
+  <div class="projects-grid">
+    <article class="project-card">
+      <div class="project-image">
+        <div class="project-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+          <span>🛍️</span>
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-tag">E-commerce</span>
+        <h3>Catálogo de roupas online</h3>
+        <p>Catálogo completo com filtros por tamanho, cor e categoria. Cada produto tem botão direto para pedido no WhatsApp.</p>
+        <div class="project-tech">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+    </article>
+    
+    <article class="project-card">
+      <div class="project-image">
+        <div class="project-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+          <span>💼</span>
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-tag">Landing Page</span>
+        <h3>Site para advogado</h3>
+        <p>Landing page moderna com formulário de contato, áreas de atuação e depoimentos de clientes.</p>
+        <div class="project-tech">
+          <span>React</span>
+          <span>CSS</span>
+          <span>Responsivo</span>
+        </div>
+      </div>
+    </article>
+    
+    <article class="project-card">
+      <div class="project-image">
+        <div class="project-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+          <span>✂️</span>
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-tag">Sistema Web</span>
+        <h3>Agendamento para barbearia</h3>
+        <p>Sistema simples onde o cliente escolhe serviço, barbeiro e horário. Confirmação automática via WhatsApp.</p>
+        <div class="project-tech">
+          <span>Node.js</span>
+          <span>JavaScript</span>
+          <span>WhatsApp API</span>
+        </div>
+      </div>
+    </article>
+    
+    <article class="project-card">
+      <div class="project-image">
+        <div class="project-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+          <span>🐍</span>
+        </div>
+      </div>
+      <div class="project-content">
+        <span class="project-tag">Automação</span>
+        <h3>Script de planilhas Python</h3>
+        <p>Automação que lê dados de múltiplas planilhas Excel, processa informações e gera relatórios consolidados.</p>
+        <div class="project-tech">
+          <span>Python</span>
+          <span>Pandas</span>
+          <span>Excel</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- NOVA SEÇÃO: Como funciona -->
+<section class="process container section">
+  <div class="section-header center">
+    <span class="section-label">Processo</span>
+    <h2>Como a gente trabalha junto</h2>
+  </div>
+  
+  <div class="process-timeline">
+    <div class="process-step">
+      <div class="step-number">1</div>
+      <h3>Conversa inicial</h3>
+      <p>Entendo seu negócio, público e objetivo. É grátis e sem compromisso.</p>
+    </div>
+    
+    <div class="process-step">
+      <div class="step-number">2</div>
+      <h3>Proposta clara</h3>
+      <p>Envio orçamento detalhado com prazo e funcionalidades. Sem surpresas.</p>
+    </div>
+    
+    <div class="process-step">
+      <div class="step-number">3</div>
+      <h3>Desenvolvimento</h3>
+      <p>Crio o projeto e vou te mostrando o progresso. Você dá feedback e ajustamos.</p>
+    </div>
+    
+    <div class="process-step">
+      <div class="step-number">4</div>
+      <h3>Entrega e suporte</h3>
+      <p>Coloco no ar, ensino a usar e fico disponível para ajustes nos primeiros 30 dias.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NOVA SEÇÃO: FAQ -->
+<section class="faq container section">
+  <div class="section-header center">
+    <span class="section-label">Dúvidas</span>
+    <h2>Perguntas frequentes</h2>
+  </div>
+  
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>Quanto tempo leva para ficar pronto?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Depende do projeto. Um cartão digital fica pronto em 3-5 dias. Um catálogo completo leva de 7 a 15 dias. Sistema customizado pode levar até 30 dias. Sempre combino prazo antes de começar.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>Preciso ter domínio e hospedagem?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Não necessariamente. Para catálogos e cartões digitais, posso usar soluções gratuitas. Para sites profissionais, recomendo contratar (custa cerca de R$ 10-30/mês) e posso te ajudar nisso.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>Você faz manutenção depois de pronto?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Sim! Os primeiros 30 dias de ajustes estão inclusos no preço. Depois disso, posso fazer um plano de manutenção mensal ou cobrar por demanda, dependendo do que fizer mais sentido pra você.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>Como funciona o pagamento?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Geralmente 50% para começar e 50% na entrega. Para projetos maiores, podemos parcelar em 3x. Aceito PIX, transferência ou cartão.</p>
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>Você atende em qual região?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Trabalho 100% online, então atendo Brasil inteiro. Se você for de Sete Lagoas/MG ou região, podemos marcar reunião presencial se preferir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="cta-section">
+  <div class="container section">
+    <div class="cta-content">
+      <h2>Vamos conversar sobre seu projeto?</h2>
+      <p>Sem compromisso. É só uma conversa para entender o que você precisa.</p>
+      <a id="btnWppContato" class="btn whatsapp large">💬 Abrir WhatsApp agora</a>
+      <p class="cta-note">Respondo em até 2 horas em dias úteis</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="dot"></span>
+        William Peixoto
+      </div>
+      
+      <!-- REDES SOCIAIS -->
+      <div class="footer-social">
+        <a href="https://instagram.com/SEU_INSTAGRAM" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        
+        <a href="https://github.com/SEU_GITHUB" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        
+        <a href="https://linkedin.com/in/SEU_LINKEDIN" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+        
+        <a href="/cdn-cgi/l/email-protection#2e4d41405a4f5a416e5d4b5b4b434f4742004d4143" class="social-link" aria-label="Email">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <span>Email</span>
+        </a>
+      </div>
+      
+      <div class="footer-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> William Peixoto — Desenvolvedor Web</p>
+      <p class="footer-location">📍 Sete Lagoas, MG</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/script.js"></script>
+
+<script>
+// Atualizar ano automaticamente
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

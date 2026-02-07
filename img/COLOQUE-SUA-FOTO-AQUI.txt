@@ -1,0 +1,56 @@
+# 📸 COLOQUE SUA FOTO AQUI
+
+## Como adicionar sua foto:
+
+1. **Tire ou consiga uma foto profissional**
+   - Fundo neutro ou sem fundo
+   - Boa iluminação
+   - Roupa profissional
+   - Olhando para câmera
+
+2. **Edite a foto** (opcional)
+   - Remova o fundo: remove.bg
+   - Ajuste cores/luz: Canva ou apps de celular
+   - Comprima: tinypng.com
+
+3. **Salve com o nome exato:**
+   ```
+   william-photo.jpg
+   ```
+
+4. **Coloque NESTA PASTA** (img/)
+
+5. **Pronto!** Atualize a página no navegador
+
+## Especificações Ideais:
+
+- **Nome do arquivo:** `william-photo.jpg` (exatamente assim)
+- **Formato:** JPG ou PNG
+- **Proporção:** 3:4 (vertical, como foto de retrato)
+- **Tamanho:** 900 x 1200 pixels
+- **Peso:** Menos de 500KB
+- **Orientação:** Vertical (retrato)
+
+## Sem foto?
+
+Se não adicionar foto, vai aparecer:
+- Emoji 👨‍💻
+- Texto "Sua foto aqui"
+- Funciona normalmente, mas fica menos profissional
+
+## Onde tirar foto profissional barata:
+
+1. **Peça para alguém tirar** (grátis)
+   - Use celular bom
+   - Luz natural (perto da janela)
+   - Parede branca/neutra de fundo
+
+2. **Fotógrafo local** (R$ 50-150)
+   - Busque no Instagram: #fotografosetellagoas
+
+3. **Booth de foto** (R$ 20-50)
+   - Alguns shoppings têm
+
+## Guia completo:
+
+Leia o arquivo **GUIA-FOTO.md** na raiz do projeto!

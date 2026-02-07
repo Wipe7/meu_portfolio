@@ -1,0 +1,134 @@
+/* ========================================
+   OVERRIDE - FORÇA TEMA ESCURO
+   Este arquivo garante que TUDO fique escuro
+   ======================================== */
+
+/* CARDS - FUNDO ESCURO SEMPRE */
+.service-card {
+  background: #1a0d2e !important;
+  border: 2px solid #7c3aed !important;
+}
+
+.service-card h3 {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  font-size: 1.5rem !important;
+}
+
+.service-card p {
+  color: #c4b5fd !important;
+  font-size: 1rem !important;
+  line-height: 1.7 !important;
+}
+
+/* CALCULADORA */
+.calculator-card,
+.calc-input-group input {
+  background: #1a0d2e !important;
+  color: #ffffff !important;
+  border-color: #7c3aed !important;
+}
+
+.calc-input-group label {
+  color: #ffffff !important;
+}
+
+.input-hint {
+  color: #c4b5fd !important;
+}
+
+/* PROJETOS */
+.project-card {
+  background: #1a0d2e !important;
+  border: 2px solid #7c3aed !important;
+}
+
+.project-card h3 {
+  color: #ffffff !important;
+}
+
+.project-card p {
+  color: #c4b5fd !important;
+}
+
+/* INFO CARDS */
+.info-card {
+  background: #1a0d2e !important;
+  border: 2px solid #7c3aed !important;
+}
+
+.info-card h4 {
+  color: #c026d3 !important;
+}
+
+.info-card p,
+.info-card li {
+  color: #c4b5fd !important;
+}
+
+/* RESULTADOS DA CALCULADORA */
+.result-block {
+  background: #1a0d2e !important;
+  border: 2px solid #7c3aed !important;
+}
+
+.result-label,
+.result-detail {
+  color: #c4b5fd !important;
+}
+
+.result-value {
+  color: #ffffff !important;
+}
+
+/* PROCESSO */
+.process-step {
+  background: #1a0d2e !important;
+  border: 2px solid #7c3aed !important;
+}
+
+.process-step h3 {
+  color: #ffffff !important;
+}
+
+.process-step p {
+  color: #c4b5fd !important;
+}
+
+/* FAQ */
+.faq-item {
+  border-color: #7c3aed !important;
+}
+
+.faq-question {
+  color: #ffffff !important;
+}
+
+.faq-answer p {
+  color: #c4b5fd !important;
+}
+
+/* FOOTER */
+.footer {
+  background: #150828 !important;
+  border-color: #7c3aed !important;
+}
+
+.footer-brand,
+.footer-links a {
+  color: #ffffff !important;
+}
+
+.footer-bottom p {
+  color: #c4b5fd !important;
+}
+
+/* CTA */
+.cta-section {
+  background: linear-gradient(135deg, #c026d3, #ec4899) !important;
+}
+
+.cta-section h2,
+.cta-section p {
+  color: #ffffff !important;
+}
